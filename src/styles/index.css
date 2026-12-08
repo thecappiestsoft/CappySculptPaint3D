@@ -1,4 +1,4 @@
-/* Entry stylesheet - imported once from src/main.js. Vite bundles the @imports. */
+/* Entry stylesheet - linked from index.html. Vite bundles the @imports; browsers resolve them natively too. */
 @import './theme.css';
 @import './base.css';
 @import './topbar.css';

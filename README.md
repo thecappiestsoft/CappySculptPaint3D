@@ -20,6 +20,9 @@ Gotowy pojedynczy plik: `CappySculptPaint3D.html` — otwórz go w przeglądarce
 
 Kod w `src/` musi zostać zbudowany przez Vite — przeglądarka nie załaduje go bezpośrednio
 (`import 'three'`, import CSS z JS). Dlatego publikowanie surowego repozytorium daje stronę bez stylów.
+Od tej wersji `index.html` linkuje style bezpośrednio (`<link rel="stylesheet">`) i zawiera *import map*
+dla `three` / `three-mesh-bvh` (CDN jsDelivr), więc strona działa poprawnie także wtedy, gdy Pages serwuje
+surowe pliki z gałęzi. Build Vite nadal jest zalecany (szybszy, bez zależności od CDN).
 
 Workflow `.github/workflows/deploy.yml` buduje aplikację i publikuje `dist/` przy każdym pushu do `main`.
 Jednorazowo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.

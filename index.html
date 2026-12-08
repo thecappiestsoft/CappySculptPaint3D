@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CappySculptPaint3D</title>
   <link rel="icon" type="image/svg+xml" href="./src/assets/icon.svg" />
+  <!-- Styles linked from HTML (not imported from JS), so the page is styled both after a Vite build
+       and when GitHub Pages serves the raw repository files. -->
+  <link rel="stylesheet" href="./src/styles/index.css" />
+  <!-- Import map: lets the browser resolve bare imports ('three', 'three-mesh-bvh') when the raw
+       src/ files are served without a build. Vite bundles these itself and ignores the map. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "three-mesh-bvh": "https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/src/index.js"
+    }
+  }
+  </script>
 </head>
 <body>
   <div id="app" class="mode-simple">
@@ -183,7 +198,7 @@
     <!-- ================= FOOTER ================= -->
     <footer class="footer">
       <span class="muted" id="footerInfo"></span>
-      <span class="copyright">© 2026 CappySoft.pl</span>
+      <span class="copyright"><a href="https://cappysoft.pl" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">© 2026 CappySoft.pl</a></span>
       <span class="muted" id="footerMem"></span>
     </footer>
   </div>

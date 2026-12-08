@@ -1,6 +1,6 @@
 // CappySculptPaint3D – entry point. Creates the viewport, wires up the UI, loads the default model.
 // Where to find things: see README.md -> "Struktura projektu / Project structure".
-import './styles/index.css';
+// Styles are linked in index.html (<link rel="stylesheet">) so they also load without a build.
 import { app } from './app/state.js';
 import { loadBuiltin } from './app/project.js';
 import { updateUndo } from './app/history.js';
