@@ -1,5 +1,7 @@
 # CappySculptPaint3D (web)
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappySculptPaint3D na CappySoft.pl](https://cappysoft.pl/2026/11/29/cappysculptpaint3d/)
+
 Malowanie PBR i rzeźbienie mikropowierzchni na modelach 3D bez modyfikacji siatki bazowej —
 przeglądarkowa implementacja specyfikacji *TexSculpt 3D*. Three.js + Vite, czysty JavaScript (ES modules), bez frameworka UI.
 
