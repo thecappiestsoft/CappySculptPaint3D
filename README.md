@@ -120,7 +120,7 @@ Zasada: `engine/` nie wie nic o DOM; `ui/` tylko wyświetla i wywołuje `app/` l
 | Mesh Baker | Curvature, AO i Thickness (ray tracing na BVH — three-mesh-bvh) |
 | Pędzle | Paint, Sculpt, Smooth, Erase, Fill, Smudge, stemple Alpha, Height-aware, symetria X/Y/Z, symetria radialna (do 32), Lazy Mouse, nacisk pióra |
 | Viewport | PBR GGX + IBL, True Displacement, tryby Solo (C), obrót światła (Shift+PPM) |
-| UI | Tryb Prosty (Sculptris-like) / Pro (Tab), menu kołowe (PPM/Spacja), graf węzłów, PL/EN, motyw jasny/ciemny |
+| UI | Tryb Prosty (Sculptris-like) / Pro (M), menu kołowe (PPM/Spacja), graf węzłów, PL/EN, motyw jasny/ciemny |
 | Import / Auto-UV | OBJ, FBX, glTF/GLB; automatyczne rozkładanie UV przy braku / nakładaniu się UV |
 | Eksport | Presety UE5 (ORM), Unity (MaskMap), Blender (16-bit PNG + 32-bit EXR) w ZIP |
 | Format .txs | Archiwum: manifest.json, geometria, rzadkie (niepuste) kafelki skompresowane gzip |
