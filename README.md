@@ -129,3 +129,7 @@ Różnice względem specyfikacji desktopowej (C++/Vulkan): obliczenia pędzla dz
 brak UDIM (jeden kafelek 0–1, UV spoza zakresu są rozkładane ponownie), maks. rozdzielczość 2K, kompresja gzip zamiast Zstd/LZ4.
 
 © 2026 CappySoft.pl
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
