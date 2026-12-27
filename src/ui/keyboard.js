@@ -23,7 +23,7 @@ export function setupKeyboard() {
     if (k >= '1' && k <= '6') { setTool(TOOLS[+k - 1]); return; }
     if (k === '[') { app.brush.size = Math.max(4, Math.round(app.brush.size / 1.15)); syncBrushInputs(); return; }
     if (k === ']') { app.brush.size = Math.min(400, Math.round(app.brush.size * 1.15)); syncBrushInputs(); return; }
-    if (e.key === 'Tab') { e.preventDefault(); setMode(isProMode() ? 'simple' : 'pro'); return; }
+    if (k === 'm') { setMode(isProMode() ? 'simple' : 'pro'); return; }
     if (k === 'c') { cycleViewMode(); return; }
     if (k === 'x') { toggleSym('x'); return; }
     if (k === 'f') { app.vp.frame(); return; }

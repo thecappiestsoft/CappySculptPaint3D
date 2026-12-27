@@ -7,7 +7,7 @@ export default {
     undoTip: 'Cofnij (Ctrl+Z)', redoTip: 'Ponów (Ctrl+Y / Ctrl+Shift+Z)',
     symmetry: 'Symetria', symmetryTip: 'Symetria lustrzana w czasie rzeczywistym (X/Y/Z)',
     resolution: 'Rozdzielczość', bakeMaps: 'Wypal mapy', bakeTip: 'Wypal mapy pomocnicze: Curvature, AO, Thickness (BVH ray tracing)',
-    viewModeTip: 'Tryb inspekcji kanałów (C)', modeTip: 'Tryb interfejsu: Prosty / Pro (Tab)', simple: 'Prosty',
+    viewModeTip: 'Tryb inspekcji kanałów (C)', modeTip: 'Tryb interfejsu: Prosty / Pro (M)', simple: 'Prosty',
     langTip: 'Język interfejsu', themeTip: 'Motyw jasny / ciemny', helpTip: 'Skróty i informacje',
     brightness: 'Jasność', size: 'Rozmiar', strength: 'Siła', depth: 'Głębokość',
     channels: 'Kanały pędzla (Multi-Channel)', roughness: 'Chropowatość', metallic: 'Metaliczność',

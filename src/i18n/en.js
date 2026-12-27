@@ -7,7 +7,7 @@ export default {
     undoTip: 'Undo (Ctrl+Z)', redoTip: 'Redo (Ctrl+Y / Ctrl+Shift+Z)',
     symmetry: 'Symmetry', symmetryTip: 'Real-time mirror symmetry (X/Y/Z)',
     resolution: 'Resolution', bakeMaps: 'Bake maps', bakeTip: 'Bake helper maps: Curvature, AO, Thickness (BVH ray tracing)',
-    viewModeTip: 'Channel inspection mode (C)', modeTip: 'UI mode: Simple / Pro (Tab)', simple: 'Simple',
+    viewModeTip: 'Channel inspection mode (C)', modeTip: 'UI mode: Simple / Pro (M)', simple: 'Simple',
     langTip: 'Interface language', themeTip: 'Light / dark theme', helpTip: 'Shortcuts & info',
     brightness: 'Brightness', size: 'Size', strength: 'Strength', depth: 'Depth',
     channels: 'Brush channels (Multi-Channel)', roughness: 'Roughness', metallic: 'Metallic',

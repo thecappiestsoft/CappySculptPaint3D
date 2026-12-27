@@ -19,6 +19,8 @@ import { setupKeyboard } from './ui/keyboard.js';
 import { setupToolbar, setMode, setTheme, refreshToolbarSelects } from './ui/toolbar.js';
 import { updateFooter } from './ui/statusBar.js';
 import { APP_NAME, STORAGE, DEFAULTS } from './config.js';
+import './cappy-a11y.css';
+import './cappy-a11y.js';
 
 window[APP_NAME] = app; // handy for debugging in the browser console
 

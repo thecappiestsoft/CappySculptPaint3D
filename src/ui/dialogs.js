@@ -24,7 +24,7 @@ async function runExport(preset) {
 // ---------- help
 const SHORTCUTS = [
   ['1 – 6', 'k_tools'], ['[ &nbsp; ]', 'k_size'], ['Ctrl', 'k_invert'], ['Space / PPM', 'k_radial'], ['Shift + PPM', 'k_light'],
-  ['Ctrl+Z / Ctrl+Y', 'k_undo'], ['Tab', 'k_mode'], ['C', 'k_view'], ['X', 'k_sym'], ['F', 'k_frame'], ['Alt + LPM', 'k_orbit'], ['ŚPM', 'k_pan'],
+  ['Ctrl+Z / Ctrl+Y', 'k_undo'], ['M', 'k_mode'], ['C', 'k_view'], ['X', 'k_sym'], ['F', 'k_frame'], ['Alt + LPM', 'k_orbit'], ['ŚPM', 'k_pan'],
 ];
 
 export function openHelp() {
