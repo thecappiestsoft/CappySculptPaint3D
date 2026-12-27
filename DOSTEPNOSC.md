@@ -16,17 +16,18 @@ Błędy WCAG w axe przed i po poprawkach: 834 → 2. Liczone łącznie na 32 ekr
 - [x] Wskaźnik z klawiatury: na obszarze rysowania Enter go włącza, strzałki prowadzą, spacja przytrzymuje, więc da się rysować i przeciągać bez myszy (2.1.1, 2.5.7)
 - [x] Pędzle, suwaki i listy mają nazwy, warstwy i węzły działają z klawiatury
 - [x] Próbki kolorów i przyciski warstw mają co najmniej 24 px (2.5.8)
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 4 ekrany. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
+- [x] Okna: Esc zamyka sprawdzone okno (2.1.2)
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy i jedno okno.
 
 ## Znane ograniczenia
 
 - Rzeźbienie polega na swobodnym ruchu ręki. Wskaźnik z klawiatury pozwala to zrobić, ale wolniej.
 - Model 3D nie ma opisu słowami.
-- Przycisk „Wypal mapy” test axe wskazuje jako za mały.
+- Test axe wskazuje przycisk „Wypal mapy” tylko wtedy, gdy zasłania go otwarte menu. Sam przycisk ma 93 × 30 px.
 
 ## Zgłaszanie problemów
 
