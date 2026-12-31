@@ -1,0 +1,97 @@
+{
+  "name": "cappysculptpaint3d",
+  "productName": "CappySculptPaint3D",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Malowanie PBR i rzeźbienie detali na modelach 3D w przeglądarce: warstwy, maski, wypalanie map i eksport tekstur. Za darmo, bez logowania.",
+  "main": "main.js",
+  "author": "CappySoft.pl <thecappiestsoft@gmail.com>",
+  "homepage": "https://www.cappysoft.pl",
+  "license": "MIT",
+  "cappy": {
+    "budowanie": [
+      "npm ci --no-audit --no-fund",
+      "npm run build"
+    ],
+    "web": "dist"
+  },
+  "scripts": {
+    "start": "node przygotuj.mjs && electron .",
+    "dist": "node przygotuj.mjs && electron-builder --publish never",
+    "test": "node test.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.0.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "pl.cappysoft.cappysculptpaint3d",
+    "copyright": "© 2026 CappySoft.pl",
+    "directories": {
+      "output": "release",
+      "buildResources": "."
+    },
+    "files": [
+      "main.js",
+      "icon.png",
+      "app/**"
+    ],
+    "publish": null,
+    "win": {
+      "icon": "icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "CappySculptPaint3D-${version}-Windows-instalator.${ext}"
+    },
+    "portable": {
+      "artifactName": "CappySculptPaint3D-${version}-Windows-przenosny.${ext}"
+    },
+    "mac": {
+      "icon": "icon.png",
+      "category": "public.app-category.education",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "CappySculptPaint3D-${version}-macOS-${arch}.${ext}",
+      "extendInfo": {
+        "NSCameraUsageDescription": "Kamera jest używana tylko w funkcjach, które jej wymagają.",
+        "NSMicrophoneUsageDescription": "Mikrofon jest używany tylko w funkcjach, które go wymagają."
+      }
+    },
+    "linux": {
+      "icon": "icon.png",
+      "category": "Education",
+      "executableName": "cappysculptpaint3d",
+      "maintainer": "CappySoft.pl <thecappiestsoft@gmail.com>",
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "artifactName": "CappySculptPaint3D-${version}-Linux-${arch}.${ext}"
+    }
+  }
+}
