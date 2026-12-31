@@ -17,10 +17,10 @@ const external = url => { if (/^(https?|mailto):/i.test(url)) shell.openExternal
 // Grafika 3D (WebGL) także bez sprawnej karty graficznej: gdy proces grafiki pada przy starcie, program włącza się ponownie w trybie programowym.
 const SOFT = '--use-angle=swiftshader';
 app.commandLine.appendSwitch('enable-unsafe-swiftshader');
-if (TEST) app.commandLine.appendSwitch('use-angle', 'swiftshader');
+if (TEST && process.platform !== 'darwin') app.commandLine.appendSwitch('use-angle', 'swiftshader'); // macOS ma zawsze Metal
 let gpuCrashes = 0;
 app.on('child-process-gone', (_e, d) => {
-  if (TEST || d.type !== 'GPU' || d.reason === 'clean-exit' || process.uptime() > 20 || process.argv.includes(SOFT) || ++gpuCrashes < 2) return;
+  if (TEST || process.platform === 'darwin' || d.type !== 'GPU' || d.reason === 'clean-exit' || process.uptime() > 20 || process.argv.includes(SOFT) || ++gpuCrashes < 2) return;
   app.relaunch({ execPath: process.env.PORTABLE_EXECUTABLE_FILE || process.env.APPIMAGE || process.execPath, args: [...process.argv.slice(1), SOFT] });
   app.exit(0);
 });
